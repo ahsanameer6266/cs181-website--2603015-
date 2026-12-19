@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Golden Crust Bakery</title>
+  <meta name="description" content="Golden Crust Bakery: fresh cakes, breads and snacks. Browse the menu and book your order online.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&amp;family=Playfair+Display:wght@700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">Golden Crust</a>
+      <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Menu</a></li>
+          <li><a href="contact.html">Order</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch dark mode">Dark</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Fresh from our oven to your table</h1>
+        <p>Golden Crust Bakery bakes cakes, breads and snacks every morning. Pick what you like and book your order online in a minute.</p>
+        <p class="hero-actions">
+          <a class="btn" href="contact.html">Book an order</a>
+          <a class="btn btn-outline" href="#why-us">Why choose us</a>
+        </p>
+      </div>
+      <img class="hero-img" src="images/hero.svg" alt="Illustration of a chocolate cake topped with cherries" width="400" height="300">
+    </section>
+
+    <section id="featured" class="section">
+      <h2>Today's favourites</h2>
+      <p>Our most loved bakes, ready to order.</p>
+      <div id="featured-cards" class="card-grid" aria-live="polite"></div>
+      <p id="featured-error" class="error" role="alert"></p>
+      <p class="center"><a class="btn btn-outline" href="gallery.html">See the full menu</a></p>
+    </section>
+
+    <section id="why-us" class="section section-alt">
+      <h2>Why choose us</h2>
+      <ul class="feature-list">
+        <li>Baked fresh every morning from simple, honest ingredients</li>
+        <li>Custom cakes for birthdays, weddings and parties</li>
+        <li>Pickup from the shop or home delivery in the city</li>
+        <li>Easy online order booking with a confirmation number</li>
+      </ul>
+      <p>Want to know more about us? Read <a href="about.html">our story</a> or visit the <a href="https://www.google.com/maps" target="_blank" rel="noopener">map</a> to find the shop.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Golden Crust Bakery. A student project for CS-181.</p>
+    <p><span id="clock"></span></p>
+  </footer>
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top" hidden>&uarr;</button>
+</body>
+</html>
