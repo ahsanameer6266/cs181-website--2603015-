@@ -1,8 +1,8 @@
 # Golden Crust Bakery
 
-**Name:** YOUR FULL NAME
-**Roll number:** YOUR ROLL NUMBER
-**Section:** YOUR SECTION
+**Name:** Ahsan Ameer
+**Roll number:** 2603015
+**Section:** A
 
 ## Topic
 
@@ -12,9 +12,9 @@ The bakery and its prices are made up for practice.
 
 ## Live site
 
-https://YOUR-USERNAME.github.io/cs181-website-YOUR-ROLL-NUMBER/
+https://ahsanameer6266.github.io/cs181-website--2603015-/
 
-Repository: https://github.com/YOUR-USERNAME/cs181-website-YOUR-ROLL-NUMBER
+Repository: https://github.com/ahsanameer6266/cs181-website--2603015-
 
 ## Pages
 
