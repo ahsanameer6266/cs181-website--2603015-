@@ -54,7 +54,7 @@ Note: the form has no server, so a valid order is confirmed on the page and save
 
 ## Screenshots
 
-Add your own screenshots to a `screenshots/` folder and link them here:
+Screenshots from desktop, mobile, and W3C validator testing:
 
 - Desktop: `screenshots/desktop.png`
 - Mobile: `screenshots/mobile.png`
