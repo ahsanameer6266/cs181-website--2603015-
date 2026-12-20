@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Chocolate Fudge Cake",
+    "category": "Cakes",
+    "price": 2400,
+    "unit": "1 kg",
+    "image": "images/chocolate-cake.svg",
+    "description": "Three layers of moist chocolate sponge with rich fudge frosting."
+  },
+  {
+    "id": 2,
+    "name": "Vanilla Strawberry Cake",
+    "category": "Cakes",
+    "price": 2200,
+    "unit": "1 kg",
+    "image": "images/strawberry-cake.svg",
+    "description": "Soft vanilla sponge layered with fresh cream and strawberries."
+  },
+  {
+    "id": 3,
+    "name": "Sourdough Loaf",
+    "category": "Bread",
+    "price": 450,
+    "unit": "per loaf",
+    "image": "images/sourdough.svg",
+    "description": "Crusty on the outside, chewy inside, baked fresh every morning."
+  },
+  {
+    "id": 4,
+    "name": "Milk Bread Rolls",
+    "category": "Bread",
+    "price": 300,
+    "unit": "pack of 6",
+    "image": "images/rolls.svg",
+    "description": "Pillowy soft rolls, perfect for breakfast or sandwiches."
+  },
+  {
+    "id": 5,
+    "name": "Chicken Patties",
+    "category": "Snacks",
+    "price": 180,
+    "unit": "each",
+    "image": "images/patty.svg",
+    "description": "Flaky golden pastry filled with spiced shredded chicken."
+  },
+  {
+    "id": 6,
+    "name": "Butter Cookies",
+    "category": "Snacks",
+    "price": 650,
+    "unit": "box of 20",
+    "image": "images/cookies.svg",
+    "description": "Crisp, buttery cookies that melt in your mouth."
+  },
+  {
+    "id": 7,
+    "name": "Cinnamon Rolls",
+    "category": "Snacks",
+    "price": 250,
+    "unit": "each",
+    "image": "images/cinnamon-roll.svg",
+    "description": "Warm swirls of cinnamon sugar topped with cream cheese glaze."
+  },
+  {
+    "id": 8,
+    "name": "Red Velvet Cupcakes",
+    "category": "Cakes",
+    "price": 1200,
+    "unit": "box of 6",
+    "image": "images/cupcakes.svg",
+    "description": "Velvety red sponge with smooth cream cheese frosting."
+  }
+]
