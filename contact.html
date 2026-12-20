@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order | Golden Crust Bakery</title>
+  <meta name="description" content="Golden Crust Bakery: fresh cakes, breads and snacks. Browse the menu and book your order online.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&amp;family=Playfair+Display:wght@700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">Golden Crust</a>
+      <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Menu</a></li>
+          <li><a href="contact.html" aria-current="page">Order</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch dark mode">Dark</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <h1>Book your order</h1>
+      <p>Fill in the form to place an order. We will confirm it by phone or email. All fields marked with * are required.</p>
+
+      <div class="order-layout">
+        <form id="order-form" class="order-form" novalidate>
+          <div class="field">
+            <label for="name">Full name *</label>
+            <input type="text" id="name" name="name" autocomplete="name">
+            <p class="error" id="name-error"></p>
+          </div>
+
+          <div class="field">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" autocomplete="email">
+            <p class="error" id="email-error"></p>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone number *</label>
+            <input type="tel" id="phone" name="phone" placeholder="03001234567" autocomplete="tel">
+            <p class="error" id="phone-error"></p>
+          </div>
+
+          <div class="field">
+            <label for="item">Bakery item *</label>
+            <select id="item" name="item">
+              <option value="">Choose an item</option>
+            </select>
+            <p class="error" id="item-error"></p>
+          </div>
+
+          <div class="field">
+            <label for="quantity">Quantity *</label>
+            <input type="number" id="quantity" name="quantity" min="1" max="50" value="1">
+            <p class="error" id="quantity-error"></p>
+          </div>
+
+          <div class="field">
+            <label for="method">Pickup or delivery *</label>
+            <select id="method" name="method">
+              <option value="">Choose one</option>
+              <option value="Pickup">Pickup from the shop</option>
+              <option value="Delivery">Home delivery</option>
+            </select>
+            <p class="error" id="method-error"></p>
+          </div>
+
+          <div class="field">
+            <label for="date">Date needed *</label>
+            <input type="date" id="date" name="date">
+            <p class="error" id="date-error"></p>
+          </div>
+
+          <div class="field">
+            <label for="message">Message (optional)</label>
+            <textarea id="message" name="message" rows="4" placeholder="Message on the cake, allergies, address for delivery"></textarea>
+          </div>
+
+          <p class="total" id="total" aria-live="polite"></p>
+          <button type="submit" class="btn">Place order</button>
+          <p id="form-message" class="form-message" role="alert"></p>
+        </form>
+
+        <aside class="recent" aria-labelledby="recent-heading">
+          <h2 id="recent-heading">Your recent orders</h2>
+          <p class="muted">Saved in this browser only.</p>
+          <ul id="recent-orders" class="recent-list"></ul>
+          <button type="button" id="clear-orders" class="btn btn-outline">Clear history</button>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Golden Crust Bakery. A student project for CS-181.</p>
+    <p><span id="clock"></span></p>
+  </footer>
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top" hidden>&uarr;</button>
+</body>
+</html>
