@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Golden Crust Bakery</title>
+  <meta name="description" content="Golden Crust Bakery: fresh cakes, breads and snacks. Browse the menu and book your order online.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&amp;family=Playfair+Display:wght@700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">Golden Crust</a>
+      <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="gallery.html">Menu</a></li>
+          <li><a href="contact.html">Order</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch dark mode">Dark</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <h1>About Golden Crust</h1>
+      <p>Golden Crust started as a small family kitchen with one oven and a big love for baking. Today we are a neighbourhood bakery that still makes everything by hand, in small batches, every single morning.</p>
+      <p>This website is a student project. The bakery, its menu and its prices are made up for practice.</p>
+    </section>
+
+    <section class="section section-alt">
+      <h2>What we promise</h2>
+      <ol class="feature-list">
+        <li>Fresh baking every day, nothing left from yesterday</li>
+        <li>Clear prices with no hidden charges</li>
+        <li>Orders confirmed quickly by phone or email</li>
+      </ol>
+    </section>
+
+    <section id="hours" class="section">
+      <h2>Opening hours and delivery</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Weekly timetable</caption>
+          <thead>
+            <tr><th scope="col">Day</th><th scope="col">Shop hours</th><th scope="col">Order delivery</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Monday to Thursday</td><td>8:00 AM - 9:00 PM</td><td>10:00 AM - 8:00 PM</td></tr>
+            <tr><td>Friday</td><td>8:00 AM - 11:00 PM</td><td>10:00 AM - 10:00 PM</td></tr>
+            <tr><td>Saturday</td><td>9:00 AM - 11:00 PM</td><td>11:00 AM - 10:00 PM</td></tr>
+            <tr><td>Sunday</td><td>9:00 AM - 8:00 PM</td><td>11:00 AM - 7:00 PM</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><a href="#main">Back to the top of this page</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Golden Crust Bakery. A student project for CS-181.</p>
+    <p><span id="clock"></span></p>
+  </footer>
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top" hidden>&uarr;</button>
+</body>
+</html>
