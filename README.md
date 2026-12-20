@@ -56,8 +56,8 @@ Note: the form has no server, so a valid order is confirmed on the page and save
 
 Screenshots from desktop, mobile, and W3C validator testing:
 
-- Desktop: `screenshots/desktop.png`
-- Mobile: `screenshots/mobile.png`
+- Desktop: `images/desktop.png`
+- Mobile: `images/mobile.jpeg`
 - W3C validator result: `screenshots/validator.png`
 
 ## Credits
