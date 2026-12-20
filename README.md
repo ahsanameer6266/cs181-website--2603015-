@@ -48,7 +48,7 @@ Note: the form has no server, so a valid order is confirmed on the page and save
 
 ## Testing
 
-- Browsers: Chrome and Firefox (add the ones you really tested)
+- Browsers: Chrome and Firefox
 - DevTools device mode at 360px width: no horizontal scrolling
 - Tested on a phone using the live link
 
